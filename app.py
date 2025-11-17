@@ -113,6 +113,6 @@ def listado():
     return render_template('listado.html', compradores=compradores, title='Listado de Compradores')
 
 # --- Ejecución de la Aplicación ---
-if __name__ == '__main__':
-    # Usar puerto 5000 por defecto para desarrollo
-    app.run(debug=True)
+# if __name__ == '__main__':
+#     # Usar puerto 5000 por defecto para desarrollo
+#     app.run(debug=True)
