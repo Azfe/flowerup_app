@@ -1,0 +1,246 @@
+body {
+    background-color: #f7f9fc; /* Fondo suave */
+    padding-bottom: 70px; /* Espacio para el footer fijo */
+}
+/* Estilo para la tabla en el listado, haciéndola un poco más compacta */
+.table td, .table th {
+    padding: 0.75rem;
+    font-size: 0.95rem;
+}
+/* Sombra más marcada para las tarjetas */
+.card {
+    border-radius: 1rem;
+}
+
+/* Fondo general */
+body {
+    background: #1e1e1e !important;
+    font-family: "Inter", sans-serif;
+    color: #e6e6e6;
+}
+
+/* ----- CARD NEUMÓRFICO ----- */
+.neumorph-card {
+    background: #1e1e1e;
+    border-radius: 25px;
+    box-shadow:
+        14px 14px 30px #141414,
+        -14px -14px 30px #292929;
+    overflow: hidden;
+}
+
+/* ----- HEADER ----- */
+.neumorph-header {
+    background: #1e1e1e;
+    padding: 24px;
+    color: #dfefff;
+    text-shadow:
+        1px 1px 2px #141414,
+        -1px -1px 2px #292929;
+    border-bottom: 1px solid rgba(0, 255, 200, 0.1);
+}
+
+/* ----- INPUTS NEUMÓRFICOS ----- */
+.neumorph-input {
+    background: #1e1e1e;
+    border: none;
+    border-radius: 18px;
+    padding: 12px 15px;
+    color: #fff;
+    box-shadow:
+        inset 5px 5px 10px #141414,
+        inset -5px -5px 10px #282828;
+}
+
+/* Acentos azules y verdes */
+.accent-bluegreen:focus {
+    outline: none;
+    box-shadow:
+        inset 3px 3px 6px #141414,
+        inset -3px -3px 6px #282828,
+        0 0 10px rgba(0, 255, 200, 0.4),
+        0 0 15px rgba(0, 180, 255, 0.3);
+    border: 1px solid rgba(0, 255, 200, 0.4);
+}
+
+/* ----- BOTÓN NEUMÓRFICO CON DEGRADADO ----- */
+.neumorph-btn-bluegreen {
+    background: linear-gradient(135deg, #00c6ff 0%, #00ffb0 100%);
+    border: none;
+    border-radius: 20px;
+    padding: 12px;
+    font-weight: 600;
+    color: #001a1a !important;
+    box-shadow:
+        5px 5px 10px #141414,
+        -5px -5px 10px #282828;
+    transition: 0.2s ease;
+}
+
+.neumorph-btn-bluegreen:hover {
+    filter: brightness(1.15);
+    box-shadow:
+        3px 3px 6px #141414,
+        -3px -3px 6px #282828,
+        0 0 12px rgba(0, 255, 200, 0.4),
+        0 0 20px rgba(0, 180, 255, 0.3);
+}
+
+.neumorph-btn-bluegreen:active {
+    box-shadow:
+        inset 3px 3px 6px #141414,
+        inset -3px -3px 6px #282828;
+}
+
+/* ======== FONDO GENERAL ======== */
+.neu-bg {
+    background: #1e1e1e;
+    color: #e6e6e6;
+    font-family: "Inter", sans-serif;
+}
+
+/* ===== HEADER ===== */
+.neu-header {
+    background: #1e1e1e;
+    border-radius: 20px;
+    margin: 15px;
+    box-shadow:
+        10px 10px 20px #141414,
+        -10px -10px 20px #292929;
+    border: 1px solid rgba(0, 255, 200, 0.1);
+}
+
+.text-accent {
+    color: #8fffea; /* verde-azulado suave */
+    text-shadow: 0 0 6px rgba(0, 255, 200, 0.3),
+                 0 0 12px rgba(0, 180, 255, 0.2);
+}
+
+/* ===== BOTONES NEUMÓRFICOS OUTLINE ===== */
+.neu-btn-outline {
+    background: #1e1e1e !important;
+    border-radius: 15px;
+    padding: 8px 16px;
+    border: 1px solid rgba(0, 255, 200, 0.4);
+    color: #00ffc8 !important;
+
+    box-shadow:
+        5px 5px 10px #141414,
+        -5px -5px 10px #292929;
+    transition: 0.25s ease;
+}
+
+.neu-btn-outline:hover {
+    color: #001a1a !important;
+    background: linear-gradient(135deg, #00c6ff, #00ffb0) !important;
+    box-shadow:
+        3px 3px 8px #141414,
+        -3px -3px 8px #292929,
+        0 0 12px rgba(0, 255, 200, 0.4);
+}
+
+.neu-btn-outline:active {
+    box-shadow:
+        inset 3px 3px 6px #141414,
+        inset -3px -3px 6px #292929;
+}
+
+/* ===== FOOTER NEUMÓRFICO ===== */
+.neu-footer {
+    background: #1e1e1e;
+    border-radius: 20px 20px 0 0;
+    width: 100%;
+
+    box-shadow:
+        -8px -8px 16px #292929,
+        8px 8px 16px #141414;
+    border-top: 1px solid rgba(0, 255, 200, 0.1);
+}
+
+.text-footer {
+    color: #00ffb0;
+}
+
+/* ============================
+      TABLA NEUMÓRFICA
+============================ */
+.neu-table {
+    color: #dcdcdc;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+}
+
+.neu-table thead tr {
+    background: #1e1e1e;
+    box-shadow:
+        6px 6px 12px #141414,
+        -6px -6px 12px #292929;
+}
+
+.neu-table thead th {
+    padding: 12px;
+    border: none;
+    font-weight: 600;
+    color: #141414;
+    text-shadow: 0 0 6px rgba(0, 255, 200, 0.4);
+}
+
+.neu-table tbody tr {
+    background: #1e1e1e;
+    box-shadow:
+        6px 6px 12px #141414,
+        -6px -6px 12px #292929;
+    transition: 0.25s ease;
+}
+
+.neu-table tbody tr:hover {
+    background: #212121;
+    box-shadow:
+        4px 4px 8px #141414,
+        -4px -4px 8px #292929,
+        0 0 12px rgba(0, 255, 200, 0.2);
+}
+
+.neu-table td {
+    padding: 12px;
+    border: none;
+}
+
+/* ============================
+      BADGES NEUMÓRFICOS
+============================ */
+.neu-badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 15px;
+    background: #1e1e1e;
+    box-shadow:
+        inset 3px 3px 6px #141414,
+        inset -3px -3px 6px #292929,
+        0 0 8px rgba(0, 255, 200, 0.3);
+    color: #00ffc8;
+    font-weight: 600;
+    border: 1px solid rgba(0, 255, 200, 0.4);
+}
+
+/* ============================
+      ALERTA NEUMÓRFICA
+============================ */
+.neu-alert {
+    background: #1e1e1e;
+    padding: 15px;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 1.1rem;
+    color: #ffdf94;
+    box-shadow:
+        inset 4px 4px 8px #141414,
+        inset -4px -4px 8px #292929;
+}
+
+/* ============================
+      BOTÓN OUTLINE (Ya usado)
+============================ */
+/* usa el mismo .neu-btn-outline ya definido en base.css */
+
+

@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+        <div class="card neumorph-card p-0">
+            <div class="card-header text-center neumorph-header">
+                <h2 class="card-title mb-0">
+                    <i class="fas fa-user-plus me-2"></i>Registro de Nuevo Comprador
+                </h2>
+            </div>
+
+            <div class="card-body p-4">
+                <form method="POST" action="{{ url_for('registro') }}">
+                    {{ form.hidden_tag() }}
+
+                    {% for field in form if field.widget.input_type != 'hidden' and field.name != 'submit' %}
+                    <div class="mb-3">
+                        {{ field.label(class="form-label text-light") }}
+
+                        {{ field(class="form-control neumorph-input accent-bluegreen" + (" is-invalid" if field.errors else "")) }}
+
+                        {% for error in field.errors %}
+                            <div class="invalid-feedback d-block">{{ error }}</div>
+                        {% endfor %}
+                    </div>
+                    {% endfor %}
+
+                    <div class="d-grid gap-2 mt-4">
+                        {{ form.submit(class="btn neumorph-btn-bluegreen btn-lg") }}
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

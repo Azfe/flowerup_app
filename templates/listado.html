@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="card neumorph-card p-0">
+    
+    <div class="card-header text-center neumorph-header">
+        <h2 class="card-title mb-0 text-accent">
+            <i class="fas fa-clipboard-list me-2"></i>Listado de Compradores Registrados
+        </h2>
+    </div>
+
+    <div class="card-body p-4">
+
+        {% if compradores %}
+        <div class="table-responsive">
+            <table class="table neu-table align-middle text-light">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Email</th>
+                        <th>Teléfono</th>
+                        <th>Ciudad</th>
+                        <th>Flor Favorita</th>
+                        <th>Cantidad</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for comprador in compradores %}
+                    <tr>
+                        <td>{{ comprador['id'] }}</td>
+                        <td>{{ comprador['nombre'] }}</td>
+                        <td>{{ comprador['email'] }}</td>
+                        <td>{{ comprador['telefono'] }}</td>
+                        <td>{{ comprador['ciudad'] }}</td>
+                        <td>
+                            <span class="neu-badge">
+                                {{ comprador['tipo_flor'] }}
+                            </span>
+                        </td>
+                        <td>{{ comprador['cantidad'] }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        {% else %}
+        <div class="neu-alert">
+            <i class="fas fa-exclamation-triangle me-2"></i>
+            Aún no hay compradores registrados.
+        </div>
+        {% endif %}
+
+        <div class="d-grid gap-2 mt-4">
+            <a href="{{ url_for('registro') }}" class="btn neu-btn-outline btn-lg">
+                <i class="fas fa-arrow-left me-1"></i> Volver al Formulario de Registro
+            </a>
+        </div>
+
+    </div>
+</div>
+{% endblock %}
